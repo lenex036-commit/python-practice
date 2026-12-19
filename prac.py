@@ -21,5 +21,4 @@ for component, details in components.items():
     for key, value in details.items():
         print(key, ":", value)
 
-
 print(components)
