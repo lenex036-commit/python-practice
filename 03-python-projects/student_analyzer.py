@@ -21,6 +21,19 @@ for student in students:
         lowest_marks=student["marks"]
         lowest_student=student["name"]
 
+    if student["marks"]>=80:
+        grade="A"
+    elif student["marks"]>=70:
+        grade="B"
+    elif student["marks"]>=60:
+        grade="C"
+    elif student["marks"]>=50:
+        grade="D"
+    else:
+        grade="F"
+
+    print(student["name"],":",grade)      
+
 average_marks= total_marks/len(students)
 
 print("AVERAGE MARKS:",average_marks)
