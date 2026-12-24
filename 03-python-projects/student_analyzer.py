@@ -11,6 +11,15 @@ lowest_student=""
 highest_student=""
 total_marks=0
 
+def calculate_average(students):
+    total_marks = 0
+
+    for student in students:
+        total_marks = total_marks + student["marks"]
+
+    average = total_marks / len(students)
+    return average
+
 for student in students:
     total_marks=total_marks + student["marks"]
     if student["marks"]>highest_marks:
@@ -34,9 +43,9 @@ for student in students:
 
     print(student["name"],":",grade)      
 
-average_marks= total_marks/len(students)
 
-print("AVERAGE MARKS:",average_marks)
+
+print("AVERAGE MARKS:",calculate_average(students))
 print("TOP STUDENT:",highest_student)
 print("HIGHEST_MARKS:",highest_marks)
 print("LOWEST MARKS:",lowest_marks)
