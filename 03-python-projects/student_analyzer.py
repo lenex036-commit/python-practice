@@ -26,7 +26,7 @@ for student in students:
         highest_marks=student["marks"]
         highest_student=student["name"]
 
-    elif student["marks"]<lowest_marks:
+    if student["marks"]<lowest_marks:
         lowest_marks=student["marks"]
         lowest_student=student["name"]
 
