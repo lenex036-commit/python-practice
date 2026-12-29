@@ -11,14 +11,30 @@ lowest_student=""
 highest_student=""
 total_marks=0
 
+def find_highest(students):
+    marks = []
+
+    for student in students:
+        marks.append(student["marks"])
+
+    highest_marks = max(marks)
+
+    for student in students:
+        if student["marks"] == highest_marks:
+            highest_student = student["name"]
+
+    return highest_student, highest_marks
+
+
 def calculate_average(students):
     total_marks = 0
 
     for student in students:
-        total_marks = total_marks + student["marks"]
+                total_marks = total_marks + student["marks"]
 
     average = total_marks / len(students)
     return average
+        
 
 for student in students:
     total_marks=total_marks + student["marks"]
@@ -29,17 +45,9 @@ for student in students:
     if student["marks"]<lowest_marks:
         lowest_marks=student["marks"]
         lowest_student=student["name"]
+def calculate_grade(marks):
+    grade = calculate_grade(student["marks"])
 
-    if student["marks"]>=80:
-        grade="A"
-    elif student["marks"]>=70:
-        grade="B"
-    elif student["marks"]>=60:
-        grade="C"
-    elif student["marks"]>=50:
-        grade="D"
-    else:
-        grade="F"
 
     print(student["name"],":",grade)      
 
