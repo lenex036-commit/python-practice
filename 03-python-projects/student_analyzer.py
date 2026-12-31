@@ -35,7 +35,20 @@ def calculate_average(students):
     average = total_marks / len(students)
     return average
         
+def calculate_grade(marks):
 
+    if marks >= 80:
+      return "A"
+    elif marks >= 70:
+      return "B"
+    elif marks >= 60:
+      return "C"
+    elif marks >= 50:
+      return "D"
+    else:
+     return "F"
+
+    #Main student loop
 for student in students:
     total_marks=total_marks + student["marks"]
     if student["marks"]>highest_marks:
@@ -45,12 +58,9 @@ for student in students:
     if student["marks"]<lowest_marks:
         lowest_marks=student["marks"]
         lowest_student=student["name"]
-def calculate_grade(marks):
+
     grade = calculate_grade(student["marks"])
-
-
-    print(student["name"],":",grade)      
-
+    print(student["name"], ":", grade)
 
 
 print("AVERAGE MARKS:",calculate_average(students))
