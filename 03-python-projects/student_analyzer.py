@@ -48,12 +48,11 @@ def calculate_grade(marks):
     else:
      return "F"
 
+highest_student, highest_marks = find_highest(students)
+
     #Main student loop
 for student in students:
     total_marks=total_marks + student["marks"]
-    if student["marks"]>highest_marks:
-        highest_marks=student["marks"]
-        highest_student=student["name"]
 
     if student["marks"]<lowest_marks:
         lowest_marks=student["marks"]
